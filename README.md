@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository has been archived and is no longer maintained.**
+> No further updates, bug fixes, or security patches will be provided. Feel free to fork the project if you wish to continue development.
+
 ## Cucumber/BDD testing for REST APIs
 
 This project provides a generic Cucumber vocabulary for testing APIs with the 
